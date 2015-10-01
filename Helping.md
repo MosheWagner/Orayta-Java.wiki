@@ -79,7 +79,7 @@
 
 כמובן, איננו אנוכיים עד כדי כך שלא נסכים לקבל תרומות.
 
-לתרומות מאובטחות באמצעות PayPal (או גרטיס אשראי), ניתן להשתמש בלחצן הבא:
+לתרומות מאובטחות באמצעות PayPal (או כרטיס אשראי), ניתן להשתמש בלחצן הבא:
 
 <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=P8RH8U6ABNJ38"><img src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif" alt="[paypal]" /></a>
 
